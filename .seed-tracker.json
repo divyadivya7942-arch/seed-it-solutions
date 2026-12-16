@@ -31,14 +31,14 @@
       "questionId": "Q0.3",
       "title": "Print Percent Symbols",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
-      "lastSolvedAt": "2026-12-16T17:08:28.169Z"
+      "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
+      "lastSolvedAt": "2026-12-16T09:31:46.776Z"
     },
     "Q0.4": {
       "questionId": "Q0.4",
@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "lastSolvedAt": "2026-12-16T09:59:59.751Z"
+    },
+    "Q0.5": {
+      "questionId": "Q0.5",
+      "title": "Read and Print Integer",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.5-read-and-print-integer",
+      "lastSolvedAt": "2026-12-16T17:08:30.042Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:08:28.169Z"
+  "lastSynced": "2026-12-16T17:08:30.042Z"
 }
