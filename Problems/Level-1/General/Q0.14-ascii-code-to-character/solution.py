@@ -15,8 +15,11 @@ from typing import *
 import sys
 
 def main():
-    code = int(sys.stdin.read().strip())
-    print(chr(code))
+    data = sys.stdin.read().split()
+    if data:
+       ascii_val = int(data[0])
+       print(chr(ascii_val))
+      
     pass
 
 if __name__ == '__main__':
