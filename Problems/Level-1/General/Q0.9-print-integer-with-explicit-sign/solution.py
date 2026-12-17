@@ -15,12 +15,11 @@ from typing import *
 import sys
 
 def main():
-    n = int(input())
-    if n >=0:
-        print("+" + str(n))
-    else:
-        print(n)
-      
+    data = sys.stdin.read().split()
+    if data:
+       n = int(data[0])
+       print(f"{n:+d}")
+  
     pass
 
 if __name__ == '__main__':
