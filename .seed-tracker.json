@@ -208,8 +208,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-18T01:11:39.170Z"
+    },
+    "Q0.18": {
+      "questionId": "Q0.18",
+      "title": "Format Float with Variable Precision",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.18-format-float-with-variable-precision",
+      "lastSolvedAt": "2026-12-18T01:11:55.022Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T01:11:46.531Z"
+  "lastSynced": "2026-12-18T01:11:55.022Z"
 }
