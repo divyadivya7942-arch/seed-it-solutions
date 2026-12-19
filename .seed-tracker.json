@@ -338,8 +338,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-19T03:32:38.375Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
+      "lastSolvedAt": "2026-12-19T03:32:44.300Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T03:32:38.375Z"
+  "lastSynced": "2026-12-19T03:32:44.300Z"
 }
