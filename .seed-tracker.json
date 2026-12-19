@@ -287,9 +287,9 @@
       ],
       "lastSolvedAt": "2026-12-18T09:22:18.872Z"
     },
-    "Q0.29": {
-      "questionId": "Q0.29",
-      "title": "Sort Three Integers",
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -297,10 +297,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
-      "lastSolvedAt": "2026-12-19T03:29:16.679Z"
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-19T03:29:17.888Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T03:29:16.679Z"
+  "lastSynced": "2026-12-19T03:29:17.888Z"
 }
