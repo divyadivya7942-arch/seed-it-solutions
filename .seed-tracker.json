@@ -364,8 +364,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2026-12-19T11:05:45.737Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T17:24:06.210Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T11:05:51.208Z"
+  "lastSynced": "2026-12-22T17:24:06.210Z"
 }
