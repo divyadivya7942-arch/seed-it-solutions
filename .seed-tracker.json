@@ -429,8 +429,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-25T02:19:43.855Z"
+    },
+    "Q0.183": {
+      "questionId": "Q0.183",
+      "title": "Swap Halves of Phone Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
+      "lastSolvedAt": "2026-12-25T17:11:25.472Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T02:19:43.855Z"
+  "lastSynced": "2026-12-25T17:11:25.472Z"
 }
