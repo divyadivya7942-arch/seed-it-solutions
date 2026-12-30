@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-35-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-40%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-36-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 37 solutions
+- **PYTHON**: 38 solutions
 - **CODE**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-30 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-29 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-28 | [Q0.271 - Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 | 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
-| 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (39 Problems)</b></summary>
+<summary><b>Level 1 (40 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -82,6 +82,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.179 — Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) `Easy` · python
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · python
 - [Q0.183 — Swap Halves of Phone Number](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) `Easy` · python
+- [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
