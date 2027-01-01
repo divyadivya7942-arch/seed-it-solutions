@@ -585,8 +585,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.228-second-largest-element-in-array",
       "lastSolvedAt": "2027-01-01T17:36:10.412Z"
+    },
+    "Q0.207": {
+      "questionId": "Q0.207",
+      "title": "Check Trimorphic Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.207-check-trimorphic-number",
+      "lastSolvedAt": "2027-01-01T17:36:15.929Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T17:36:10.412Z"
+  "lastSynced": "2027-01-01T17:36:15.929Z"
 }
