@@ -586,9 +586,9 @@
       "folderPath": "Problems/Level-1/General/Q0.228-second-largest-element-in-array",
       "lastSolvedAt": "2027-01-01T17:36:10.412Z"
     },
-    "Q0.207": {
-      "questionId": "Q0.207",
-      "title": "Check Trimorphic Number",
+    "Q0.209": {
+      "questionId": "Q0.209",
+      "title": "Check Happy Number",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -596,10 +596,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.207-check-trimorphic-number",
-      "lastSolvedAt": "2027-01-01T17:36:15.929Z"
+      "folderPath": "Problems/Level-1/General/Q0.209-check-happy-number",
+      "lastSolvedAt": "2027-01-01T17:36:17.368Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T17:36:15.929Z"
+  "lastSynced": "2027-01-01T17:36:17.368Z"
 }
