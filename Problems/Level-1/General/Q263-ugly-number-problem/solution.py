@@ -1,0 +1,24 @@
+"""
+Problem: Q263 - Ugly Number Problem
+Category: General
+Difficulty: Easy
+Level: Level 1
+Platform: SEED-IT Platform (https://seedit.site)
+Date Solved: 2027-01-01
+Language: python
+"""
+
+n=int(input().strip("[]"))
+if n<=0:
+  print("false")
+else:
+  while n%2==0:
+    n=n//2
+  while n%3==0:
+    n=n//3
+  while n%5==0:
+    n=n//5
+  if n==1:
+    print("true")
+  else:
+    print("false")
